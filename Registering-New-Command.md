@@ -6,8 +6,13 @@ Let's first look at the syntax:
 brig command /commandName <argType> [<argName:argType>]:
 ```
 `commandName` = What your command will be.   
+
 `argType` = The type of arg to use. (see HERE). While some of these may match Skript types, Skript types are not accepted here, only Brig Argument types are available. Note: Spaces currently not supported (will error).   
-`argName` = The name of the arg. This is used to create a local variable for the argument to be used in the command trigger. If this isn't set, the name will default to the name of the arg type.   
+
+`argName` = The name of the arg.    
+This is used to create a local variable for the argument to be used in the command trigger.      
+If this isn't set, the name will default to the name of the arg type.   
+
 `[]` = Just like Skript, wrapping the arg with brackets makes it optional.    
 **NOTE:** Currently there are no arg defaults at the moment.
 
@@ -15,6 +20,13 @@ Let's try a quick example:
 ```hs
 brig command /move <player> <location>:
 ```
+
+# ARGUMENTS:
+Brig command arguments act very similar to Skript. These ones do not take in Skript types, they take in special SkBriggy Brig Argument types.    
+When an argument is created, such as `<player>`, a local variable is created that matches the name, like `{_player}`, which can be used in your trigger section.   
+You can also give them your own names, `<bloop:player>` which would create the variable `{_bloop}`.    
+If two names/argTypes match, a number will be appended in the local variable, ex:   
+`<player> <player>` would create the variables `{_player}` and `{_player2}`
 
 # ENTRIES:
 Just like a Skript command, we have a few entries.   
