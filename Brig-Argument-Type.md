@@ -61,7 +61,7 @@ Type: `namespaced key` Pattern: `(namespacedkey|mckey)`
      
 Type: `boolean` Pattern: `boolean`         
 Type: `text` Pattern: `text`         
-- Represents a string of text wrapped in quotes, when typing the command you'd do `"look mah this is a text"`     
+- Represents a string. These can be single words, like the `string` argument, or have additional characters (e.g. spaces, symbols) if surrounded by quotes. To type quotation marks, you can use `\"` to escape these special characters.     
 
 Type: `string` Pattern: `string`      
 - Represents a single word. These words can only contain alphanumeric characters (A-Z, a-z and 0-9), and the underscore character.
