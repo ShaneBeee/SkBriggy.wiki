@@ -33,7 +33,7 @@ Just like a Skript command, we have a few sections to do stuff.
 `arguments:` = In this section you can register arguments (mostly useless as you can do this in the command itself, but useful for custom string args with suggestions, see `Register Argument` effect).    
 `trigger:` = Just like Skript, this is where your code will run.
 
-### Examples:
+## Examples:
 ```hs
 brig command /move <player> <location>:
   permission: myscript.move
