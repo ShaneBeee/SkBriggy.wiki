@@ -24,8 +24,8 @@ Type: `objective` Pattern: `objective`
 Type: `particle` Pattern: `particle`         
 Type: `potioneffect` Pattern: `potion[ ]effect[ type]`         
 Type: `recipe` Pattern: `recipe`       
-- Represents a recipe. This will return as a NamespacedKey, if you are using SkBee you're fine, otherwise just stringify it to be usable.    
-  
+- Represents a recipe. If you have an addon (such as SkBee) which supports NamespacedKeys it will return as a NamespacedKey otherwise it will return as a string.      
+
 Type: `sound` Pattern: `sound`         
 - Represents a sound, returned as a string.      
 
