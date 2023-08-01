@@ -1,0 +1,61 @@
+Here is a list of different argument options for Brig Commands.
+
+Type: `integer` Pattern: `int[eger]`         
+Type: `integer range` Pattern: `int[eger][ ]range`    
+- Represents a range of integers, typed as `1..10`.    
+This will return a special IntRange object, which SkBriggy has an expression to get the high/low of the range.    
+ 
+Type: `float` Pattern: `float`         
+Type: `double` Pattern: `double`         
+Type: `biome` Pattern: `biome`         
+- Represents a biome that is register to the server.    
+NOTE: While it may show custom biomes from data packs, Bukkit (and therefor Skript) will not recognize the custom biomes.    
+
+Type: `block state` Pattern: `block[[ ](state|data)]`     
+- Represents a block state in Minecraft. Typed like `minecraft:oak_stairs[facing=east,waterlogged=false]`. This will return a BlockData which can be used in Skript.    
+ 
+Type: `enchantment` Pattern: `enchant[ment]`         
+Type: `itemstack` Pattern: `item[stack]`     
+- Represents an ItemStack which also supports NBT, just like Minecraft's give command.    
+Typed as `minecraft:diamond_sword{Damage:500}`.     
+    
+Type: `loottable` Pattern: `loot[ ]table`         
+Type: `objective` Pattern: `objective`         
+Type: `particle` Pattern: `particle`         
+Type: `potioneffect` Pattern: `potion[ ]effect[ type]`         
+Type: `recipe` Pattern: `recipe`       
+- Represents a recipe. This will return as a NamespacedKey, if you are using SkBee you're fine, otherwise just stringify it to be usable.    
+  
+Type: `sound` Pattern: `sound`         
+- Represents a sound, returned as a string.      
+
+Type: `team` Pattern: `team`      
+- Represents a Minecraft team. If you have an addon (such as SkBee) that has the Team type registered this will return as a team object, otherwise it will return as the name of the team.    
+   
+Type: `time` Pattern: `time`         
+- Represents a Minecraft world time. Ex `1d` would be 1 minecraft day or 24000 ticks.      
+
+Type: `world` Pattern: `world`         
+Type: `entity` Pattern: `entity`        
+- Represents a SINGLE entity, which supports Minecraft's command selectors.      
+ 
+Type: `entities` Pattern: `entities`    
+- Represents a list of entities, which supports Minecraft's command selectors.      
+
+Type: `player` Pattern: `player`    
+- Represents a SINGLE player, which supports Minecraft's command selectors.      
+      
+Type: `players` Pattern: `players`  
+- Represents a list of players, which supports Minecraft's command selectors.      
+       
+Type: `offlineplayer` Pattern: `offline[ ]player`         
+Type: `location` Pattern: `loc[ation]`         
+Type: `location 2d` Pattern: `loc[ation][ ]2d`         
+- Represents a location with just the x/z coordinates. The y coord will default to 0.      
+
+Type: `namespaced key` Pattern: `(namespacedkey|mckey)`    
+- Represents a Minecraft Resource Location, commonly known as NamespacedKey in Bukkit. If you have an addon (such as SkBee) which supports NamespacedKeys it will return as such otherwise it will return as a string.    
+     
+Type: `boolean` Pattern: `boolean`         
+Type: `text` Pattern: `text`         
+Represents a string of text wrapped in quotes, when typing the command you'd do `"look mah this is a text"`
