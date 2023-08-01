@@ -35,7 +35,10 @@ Type: `team` Pattern: `team`
 Type: `time` Pattern: `time`         
 - Represents a Minecraft world time. Ex `1d` would be 1 minecraft day or 24000 ticks.      
 
-Type: `world` Pattern: `world`         
+Type: `world` Pattern: `world`     
+Type: `entitytype` Pattern: `entitytype`     
+- Represents a type of entity in Minecraft. Will return as a Skript EntityData (which is basically entity type in Skript)     
+    
 Type: `entity` Pattern: `entity`        
 - Represents a SINGLE entity, which supports Minecraft's command selectors.      
  
@@ -58,4 +61,7 @@ Type: `namespaced key` Pattern: `(namespacedkey|mckey)`
      
 Type: `boolean` Pattern: `boolean`         
 Type: `text` Pattern: `text`         
-Represents a string of text wrapped in quotes, when typing the command you'd do `"look mah this is a text"`
+- Represents a string of text wrapped in quotes, when typing the command you'd do `"look mah this is a text"`     
+
+Type: `string` Pattern: `string`      
+- Represents a string without spaces
