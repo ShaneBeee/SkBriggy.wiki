@@ -7,7 +7,7 @@ brig command /commandName <argType> [<argName:argType>]:
 ```
 `commandName` = What your command will be.   
 
-`argType` = The type of arg to use. See a list of [**Brig Argument Types**](https://github.com/ShaneBeee/SkBriggy/wiki/Brig-Argument)           
+`argType` = The type of arg to use. See a list of [**Brig Argument Types**](https://github.com/ShaneBeee/SkBriggy/wiki/Brig-Argument-Type)           
 . While some of these may match Skript types, Skript types are not accepted here, only Brig Argument types are available. Note: Spaces currently not supported (will error).   
 
 `argName` = The name of the arg.    
