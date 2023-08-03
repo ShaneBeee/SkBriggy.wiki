@@ -7,7 +7,7 @@ brig command /leban:
 		register player arg "player"
 		register int arg "time"
 		register string arg "span" using "minutes", "hours" and "days"
-		register text arg "reason"
+		register greedy string arg "reason" using "cheating", "harassment", "racism", "bad language" and "<type your own>"
 	trigger:
 		set {_timespan} to "%{_time}% %{_span}%" parsed as time span
 		set {_reason} to "&c%{_reason}%"
