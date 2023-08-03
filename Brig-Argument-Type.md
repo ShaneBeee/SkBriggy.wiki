@@ -148,7 +148,8 @@ Pattern: `skript[ ]color`
 Pattern: `boolean`
 - Represents a true/false boolean.
 
-### String: Pattern: `string`      
+### String: 
+Pattern: `string`      
 - Represents a single word. These words can only contain alphanumeric characters (A-Z, a-z and 0-9), and the underscore character.
 
 ### Text:
