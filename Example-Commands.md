@@ -16,7 +16,7 @@ brig command /leban:
 		send "&7[&bBan&7] &eYou banned &b%{_player}% &efor &b%{_timespan}% &edue to &f""%{_reason}%&f"""
 ```
 ### Usage:
-`/leban ShaneBee 10 days "you were super bad today"`
+`/leban ShaneBee 10 days you were super bad today`
 
 # Teleport Command
 ```hs
