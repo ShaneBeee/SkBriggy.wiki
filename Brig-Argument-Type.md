@@ -90,6 +90,12 @@ Type: `location 2d` Pattern: `loc[ation][ ]2d`
 Type: `namespaced key` Pattern: `(namespacedkey|mckey)`    
 - Represents a Minecraft Resource Location, commonly known as NamespacedKey in Bukkit. If you have an addon (such as SkBee) which supports NamespacedKeys it will return as such otherwise it will return as a string.    
      
+## SKRIPT:
+### ItemType:
+Pattern: `itemtype`     
+- Represents a Skript ItemType. Similar to a Minecraft ItemStack but without the "minecraft:" namespace and without NBT.   
+
+## OTHER:
 Type: `boolean` Pattern: `boolean`         
 Type: `text` Pattern: `text`         
 - Represents a string. These can be single words, like the `string` argument, or have additional characters (e.g. spaces, symbols) if surrounded by quotes. To type quotation marks, you can use `\"` to escape these special characters.     
