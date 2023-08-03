@@ -26,7 +26,7 @@ brig command /letp <player> <location>:
 ```
 ### Usage:
 `/letp ShaneBee ~ ~20 ~`    
-`/letp ShaneBee 1 100 1`
+`/letp @r 1 100 1`
 
 # Item Command
 ```hs
