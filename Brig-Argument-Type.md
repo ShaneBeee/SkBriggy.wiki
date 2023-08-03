@@ -8,6 +8,13 @@ When using in the register arg effect, `with %objects%` will actually be used as
 ex: `register int arg "blah" using 1 and 100`    
 1 being the min amount and 100 being the max amount.
 
+### Long:
+Pattern: `long`
+- Represents a long argument.      
+When using in the register arg effect, `with %objects%` will actually be used as min/max values.     
+ex: `register long arg "blah" using 1 and 100`    
+1 being the min amount and 100 being the max amount.
+
 ### Integer Range:
 Pattern: `int[eger][ ]range`    
 - Represents a range of integers, typed as `1..10`.    
