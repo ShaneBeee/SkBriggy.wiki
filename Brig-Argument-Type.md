@@ -1,23 +1,56 @@
 Here is a list of different argument options for Brig Commands.
 
-Type: `integer` Pattern: `int[eger]`         
-Type: `integer range` Pattern: `int[eger][ ]range`    
+## NUMBERS:
+### Integer:
+Pattern: `int[eger]`         
+
+### Integer Range:
+Pattern: `int[eger][ ]range`    
 - Represents a range of integers, typed as `1..10`.    
 This will return a special IntRange object, which SkBriggy has an expression to get the high/low of the range.    
- 
-Type: `float` Pattern: `float`         
-Type: `double` Pattern: `double`         
-Type: `biome` Pattern: `biome`         
+
+### Float:
+Pattern: `float`
+
+### Double:      
+Pattern: `double`   
+
+## MINECRAFT:      
+### Biome:
+Pattern: `biome`         
 - Represents a biome that is register to the server.    
 NOTE: While it may show custom biomes from data packs, Bukkit (and therefor Skript) will not recognize the custom biomes.    
 
-Type: `block state` Pattern: `block[[ ](state|data)]`     
-- Represents a block state in Minecraft. Typed like `minecraft:oak_stairs[facing=east,waterlogged=false]`. This will return a BlockData which can be used in Skript.    
- 
-Type: `enchantment` Pattern: `enchant[ment]`         
-Type: `itemstack` Pattern: `item[stack]`     
+### BlockState:
+Pattern: `block[[ ](state|data)]`     
+- Represents a block state in Minecraft. Typed like `minecraft:oak_stairs[facing=east,waterlogged=false]`.      
+This will return a BlockData which can be used in Skript.    
+
+### Command:
+Pattern: `command`     
+- Represents a command. This allows users to enter the name and arguments of any other command as an argument to this command.    
+
+### Component:
+Pattern: `component`    
+- Represents a json component. If running SkBee will return as a text component otherwise will return as a string.
+
+### Dimension:
+Pattern: `dimension`
+- Represents a dimension in Minecraft (referred to as a World in Bukkit).      
+Same as a world but will use Minecraft namespaces.
+
+### Enchantment:
+Pattern: `enchant[ment]`   
+
+### EntityType:
+Pattern: `entitytype`     
+- Represents a type of entity in Minecraft. Will return as a Skript EntityData (which is basically entity type in Skript)     
+
+### ItemStack:
+Pattern: `item[stack]`     
 - Represents an ItemStack which also supports NBT, just like Minecraft's give command.    
-Typed as `minecraft:diamond_sword{Damage:500}`.     
+Typed as `minecraft:diamond_sword{Damage:500}`.       
+If you want to not have the NBT available, see [**ItemType**]()
     
 Type: `loottable` Pattern: `loot[ ]table`         
 Type: `objective` Pattern: `objective`         
@@ -36,9 +69,7 @@ Type: `time` Pattern: `time`
 - Represents a Minecraft world time. Ex `1d` would be 1 minecraft day or 24000 ticks.      
 
 Type: `world` Pattern: `world`     
-Type: `entitytype` Pattern: `entitytype`     
-- Represents a type of entity in Minecraft. Will return as a Skript EntityData (which is basically entity type in Skript)     
-    
+
 Type: `entity` Pattern: `entity`        
 - Represents a SINGLE entity, which supports Minecraft's command selectors.      
  
