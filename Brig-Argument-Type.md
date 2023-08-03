@@ -1,6 +1,6 @@
 Here is a list of different argument options for Brig Commands.
 
-## NUMBERS:
+# NUMBERS:
 ### Integer:
 Pattern: `int[eger]`         
 
@@ -15,7 +15,7 @@ Pattern: `float`
 ### Double:      
 Pattern: `double`   
 
-## MINECRAFT:      
+# MINECRAFT:      
 ### Biome:
 Pattern: `biome`         
 - Represents a biome that is register to the server.    
@@ -97,7 +97,7 @@ Pattern: `time`
 Pattern: `world`
 - Represents a world. Similar to dimension but using Bukkit world names not Minecraft namespaces.
 
-## ENTITY:
+# ENTITY:
 ### Entity:
 Pattern: `entity`        
 - Represents a SINGLE entity, which supports Minecraft's command selectors.      
@@ -133,7 +133,7 @@ If no world is included it will default to the world of the executor of the comm
 Type: `namespaced key` Pattern: `(namespacedkey|mckey)`    
 - Represents a Minecraft Resource Location, commonly known as NamespacedKey in Bukkit. If you have an addon (such as SkBee) which supports NamespacedKeys it will return as such otherwise it will return as a string.    
      
-## SKRIPT:
+# SKRIPT:
 ### ItemType:
 Pattern: `itemtype`     
 - Represents a Skript ItemType. Similar to a Minecraft ItemStack but without the "minecraft:" namespace and without NBT. 
@@ -142,7 +142,7 @@ Pattern: `itemtype`
 Pattern: `skript[ ]color`
 - Represents a color in Skript.  
 
-## OTHER:
+# OTHER:
 ### Boolean:
 Pattern: `boolean`
 - Represents a true/false boolean.
