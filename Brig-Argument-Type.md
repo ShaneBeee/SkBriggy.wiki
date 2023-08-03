@@ -152,5 +152,5 @@ Pattern: `text`
 Pattern: `greedy[ ]string`
 - Represents a string of text. This operates just like the text argument does but without the need of quotes.      
 **NOTE:** This argument type can ONLY BE LAST. You can't put other args after it.       
-`brig command /test <int> <greedystring>` 👍       
-`brig command /test <greedystring> <int>` 👎        
+`brig command /test <int> <greedystring>:` 👍       
+`brig command /test <greedystring> <int>:` 👎        
