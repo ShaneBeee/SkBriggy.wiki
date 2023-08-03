@@ -25,6 +25,7 @@ NOTE: While it may show custom biomes from data packs, Bukkit (and therefor Skri
 Pattern: `block[[ ](state|data)]`     
 - Represents a block state in Minecraft. Typed like `minecraft:oak_stairs[facing=east,waterlogged=false]`.      
 This will return a BlockData which can be used in Skript.    
+See [**McWiki**](https://minecraft.fandom.com/wiki/Argument_types#minecraft:block_state) for a more detailed description of what you can do.
 
 ### Command:
 Pattern: `command`     
@@ -32,7 +33,8 @@ Pattern: `command`
 
 ### Component:
 Pattern: `component`    
-- Represents a json component. If running SkBee will return as a text component otherwise will return as a string.
+- Represents a json component. If running SkBee will return as a text component otherwise will return as a string.      
+See [**McWiki**](https://minecraft.fandom.com/wiki/Argument_types#minecraft:component) for more details.
 
 ### Dimension:
 Pattern: `dimension`
