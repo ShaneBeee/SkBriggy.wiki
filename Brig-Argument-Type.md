@@ -50,42 +50,83 @@ Pattern: `entitytype`
 Pattern: `item[stack]`     
 - Represents an ItemStack which also supports NBT, just like Minecraft's give command.    
 Typed as `minecraft:diamond_sword{Damage:500}`.       
-If you want to not have the NBT available, see [**ItemType**]()
+If you want to not have the NBT available, see [**ItemType**](#itemtype)
     
-Type: `loottable` Pattern: `loot[ ]table`         
-Type: `objective` Pattern: `objective`         
-Type: `particle` Pattern: `particle`         
-Type: `potioneffect` Pattern: `potion[ ]effect[ type]`         
-Type: `recipe` Pattern: `recipe`       
+### LootTable:
+Pattern: `loot[ ]table`   
+- Represents a LootTable.
+
+### Message:
+Pattern: `message`
+- Represents a text argument that also supports entity selectors.       
+See [**McWiki**](https://minecraft.fandom.com/wiki/Argument_types#minecraft:message) for more details
+
+### NBT:
+Pattern: `nbt`
+- Represents an NBT string.      
+If you have SkBee with NBT enabled, this will return as an NBT Compound, otherwise as a string.
+      
+### Objective:
+Pattern: `objective`         
+
+### Particle:
+Pattern: `particle`         
+
+### PotionEffectType:
+Pattern: `potion[ ]effect[ type]`
+
+### Recipe:
+Pattern: `recipe`       
 - Represents a recipe. If you have an addon (such as SkBee) which supports NamespacedKeys it will return as a NamespacedKey otherwise it will return as a string.      
 
-Type: `sound` Pattern: `sound`         
+### Sound:
+Pattern: `sound`         
 - Represents a sound, returned as a string.      
 
-Type: `team` Pattern: `team`      
+### Team:
+Pattern: `team`      
 - Represents a Minecraft team. If you have an addon (such as SkBee) that has the Team type registered this will return as a team object, otherwise it will return as the name of the team.    
    
-Type: `time` Pattern: `time`         
+### Time:
+Pattern: `time`         
 - Represents a Minecraft world time. Ex `1d` would be 1 minecraft day or 24000 ticks.      
 
-Type: `world` Pattern: `world`     
+### World:
+Pattern: `world`
+- Represents a world. Similar to dimension but using Bukkit world names not Minecraft namespaces.
 
-Type: `entity` Pattern: `entity`        
+## ENTITY:
+### Entity:
+Pattern: `entity`        
 - Represents a SINGLE entity, which supports Minecraft's command selectors.      
  
-Type: `entities` Pattern: `entities`    
-- Represents a list of entities, which supports Minecraft's command selectors.      
+### Entities:
+Pattern: `entities`    
+- Represents a LIST of entities, which supports Minecraft's command selectors.      
 
-Type: `player` Pattern: `player`    
+### Player:
+Pattern: `player`    
 - Represents a SINGLE player, which supports Minecraft's command selectors.      
       
-Type: `players` Pattern: `players`  
-- Represents a list of players, which supports Minecraft's command selectors.      
+### Players:
+Pattern: `players`  
+- Represents a LIST of players, which supports Minecraft's command selectors.      
        
-Type: `offlineplayer` Pattern: `offline[ ]player`         
-Type: `location` Pattern: `loc[ation]`         
-Type: `location 2d` Pattern: `loc[ation][ ]2d`         
-- Represents a location with just the x/z coordinates. The y coord will default to 0.      
+### OfflinePlayer:
+Pattern: `offline[ ]player`
+- Represents an offline player, which supports Minecraft's command selectors. 
+
+## BUKKIT:
+### Location:
+Pattern: `loc[ation]`
+- Represents a location.       
+If no world is included it will default to the world of the executor of the command. 
+    
+### Location 2D:
+Pattern: `loc[ation][ ]2d`         
+- Represents a location with just the x/z coordinates.        
+The y coord will default to 0.       
+If no world is included it will default to the world of the executor of the command.     
 
 Type: `namespaced key` Pattern: `(namespacedkey|mckey)`    
 - Represents a Minecraft Resource Location, commonly known as NamespacedKey in Bukkit. If you have an addon (such as SkBee) which supports NamespacedKeys it will return as such otherwise it will return as a string.    
@@ -96,9 +137,20 @@ Pattern: `itemtype`
 - Represents a Skript ItemType. Similar to a Minecraft ItemStack but without the "minecraft:" namespace and without NBT.   
 
 ## OTHER:
-Type: `boolean` Pattern: `boolean`         
-Type: `text` Pattern: `text`         
+### Boolean:
+Pattern: `boolean`
+- Represents a true/false boolean.
+
+### String: Pattern: `string`      
+- Represents a single word. These words can only contain alphanumeric characters (A-Z, a-z and 0-9), and the underscore character.
+
+### Text:
+Pattern: `text`         
 - Represents a string. These can be single words, like the `string` argument, or have additional characters (e.g. spaces, symbols) if surrounded by quotes. To type quotation marks, you can use `\"` to escape these special characters.     
 
-Type: `string` Pattern: `string`      
-- Represents a single word. These words can only contain alphanumeric characters (A-Z, a-z and 0-9), and the underscore character.
+### GreedyString:
+Pattern: `greedy[ ]string`
+- Represents a string of text. This operates just like the text argument does but without the need of quotes.      
+**NOTE:** This argument type can ONLY BE LAST. You can't put other args after it.       
+`brig command /test <int> <greedystring>` 👍       
+`brig command /test <greedystring> <int>` 👎        
