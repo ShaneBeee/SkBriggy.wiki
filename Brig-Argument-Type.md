@@ -118,7 +118,7 @@ Pattern: `players`
 Pattern: `offline[ ]player`
 - Represents an offline player, which supports Minecraft's command selectors. 
 
-## BUKKIT:
+# BUKKIT:
 ### Location:
 Pattern: `loc[ation]`
 - Represents a location.       
