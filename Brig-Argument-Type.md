@@ -130,8 +130,9 @@ Pattern: `loc[ation][ ]2d`
 The y coord will default to 0.       
 If no world is included it will default to the world of the executor of the command.     
 
-Type: `namespaced key` Pattern: `(namespacedkey|mckey)`    
-- Represents a Minecraft Resource Location, commonly known as NamespacedKey in Bukkit. If you have an addon (such as SkBee) which supports NamespacedKeys it will return as such otherwise it will return as a string.    
+### NamespacedKey:
+Pattern: `(namespacedkey|mckey)`    
+- Represents a Minecraft ResourceLocation, commonly known as NamespacedKey in Bukkit. If you have an addon (such as SkBee) which supports NamespacedKeys it will return as such otherwise it will return as a string.    
      
 # SKRIPT:
 ### ItemType:
