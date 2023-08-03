@@ -136,7 +136,11 @@ Type: `namespaced key` Pattern: `(namespacedkey|mckey)`
 ## SKRIPT:
 ### ItemType:
 Pattern: `itemtype`     
-- Represents a Skript ItemType. Similar to a Minecraft ItemStack but without the "minecraft:" namespace and without NBT.   
+- Represents a Skript ItemType. Similar to a Minecraft ItemStack but without the "minecraft:" namespace and without NBT. 
+
+### Skriptcolor:
+Pattern: `skript[ ]color`
+- Represents a color in Skript.  
 
 ## OTHER:
 ### Boolean:
