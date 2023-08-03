@@ -2,7 +2,11 @@ Here is a list of different argument options for Brig Commands.
 
 # NUMBERS:
 ### Integer:
-Pattern: `int[eger]`         
+Pattern: `int[eger]`
+- Represents an integer argument.      
+When using in the register arg effect, `with %objects%` will actually be used as min/max values.     
+ex: `register int arg "blah" using 1 and 100`    
+1 being the min amount and 100 being the max amount.
 
 ### Integer Range:
 Pattern: `int[eger][ ]range`    
@@ -11,9 +15,17 @@ This will return a special IntRange object, which SkBriggy has an expression to 
 
 ### Float:
 Pattern: `float`
+- Represents a float argument.      
+When using in the register arg effect, `with %objects%` will actually be used as min/max values.     
+ex: `register float arg "blah" using 1 and 2`    
+1 being the min amount and 2 being the max amount.
 
 ### Double:      
-Pattern: `double`   
+Pattern: `double`
+- Represents a double argument.      
+When using in the register arg effect, `with %objects%` will actually be used as min/max values.     
+ex: `register double arg "blah" using 1 and 5`    
+1 being the min amount and 5 being the max amount. 
 
 # MINECRAFT:      
 ### Biome:
