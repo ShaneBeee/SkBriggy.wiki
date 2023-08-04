@@ -2,12 +2,9 @@ Here are some simple examples
 
 # Ban Command
 ```hs
-brig command /leban:
+brig command /leban <player> <time:int> <span:string> <reason:greedy string>:
 	arguments:
-		register player arg "player"
-		register int arg "time"
-		register string arg "span" using "minutes", "hours" and "days"
-		register greedy string arg "reason" using "cheating", "harassment", "racism", "bad language" and "<type your own>"
+		set suggestions of arg "span" to "minutes", "hours" and "days"
 	trigger:
 		set {_timespan} to "%{_time}% %{_span}%" parsed as time span
 		set {_reason} to "&c%{_reason}%"
