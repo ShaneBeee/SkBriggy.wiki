@@ -2,7 +2,7 @@ Here are some simple examples
 
 # Ban Command
 ```hs
-brig command /leban <player> <time:int> <span:string> <reason:greedy string>:
+brig command /brigban <player> <time:int> <span:string> <reason:greedy string>:
 	arguments:
 		set suggestions of arg "span" to "minutes", "hours" and "days"
 	trigger:
@@ -13,7 +13,10 @@ brig command /leban <player> <time:int> <span:string> <reason:greedy string>:
 		send "&7[&bBan&7] &eYou banned &b%{_player}% &efor &b%{_timespan}% &edue to &f""%{_reason}%&f"""
 ```
 **Usage**:      
-`/leban ShaneBee 10 days you were super bad today`
+`/brigban ShaneBee 10 days you were super bad today`  
+
+**Visual**:         
+![](https://i.imgur.com/tIQToCc.gif)
 
 # Teleport Command
 ```hs
