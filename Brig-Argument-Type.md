@@ -98,6 +98,8 @@ Pattern: `objective`
 
 ### Particle:
 Pattern: `particle`         
+- Represents a particle. This will return as an object called [**ParticleData**](https://skripthub.net/docs/?id=9799).    
+You can retrieve the data type and particle from this, see docs for [**ParticleData - Data Type**](https://skripthub.net/docs/?id=9797) and [**ParticleData - Particle**](https://skripthub.net/docs/?id=9798)
 
 ### PotionEffectType:
 Pattern: `potion[ ]effect[ type]`
