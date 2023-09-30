@@ -40,11 +40,17 @@ Pattern: `biome`
 - Represents a biome that is register to the server.    
 NOTE: While it may show custom biomes from data packs, Bukkit (and therefor Skript) will not recognize the custom biomes.    
 
+### Block POS:
+Pattern: `block[ ]pos`
+- Represents the pos of a block. Similar to the location argument, but using integers instead of doubles.     
+This will return a Location which can be used in Skript.     
+See[**McWiki**](https://minecraft.wiki/w/Argument_types#block_pos) for more details.
+
 ### BlockState:
 Pattern: `block[[ ](state|data)]`     
 - Represents a block state in Minecraft. Typed like `minecraft:oak_stairs[facing=east,waterlogged=false]`.      
 This will return a BlockData which can be used in Skript.    
-See [**McWiki**](https://minecraft.fandom.com/wiki/Argument_types#minecraft:block_state) for a more detailed description of what you can do.
+See [**McWiki**](https://minecraft.wiki/w/Argument_types#minecraft:block_state) for a more detailed description of what you can do.
 
 ### Command:
 Pattern: `command`     
@@ -53,7 +59,7 @@ Pattern: `command`
 ### Component:
 Pattern: `component`    
 - Represents a json component. If running SkBee will return as a text component otherwise will return as a string.      
-See [**McWiki**](https://minecraft.fandom.com/wiki/Argument_types#minecraft:component) for more details.
+See [**McWiki**](https://minecraft.wiki/w/Argument_types#minecraft:component) for more details.
 
 ### Dimension:
 Pattern: `dimension`
@@ -80,7 +86,7 @@ Pattern: `loot[ ]table`
 ### Message:
 Pattern: `message`
 - Represents a text argument that also supports entity selectors.       
-See [**McWiki**](https://minecraft.fandom.com/wiki/Argument_types#minecraft:message) for more details
+See [**McWiki**](https://minecraft.wiki/w/Argument_types#minecraft:message) for more details
 
 ### NBT:
 Pattern: `nbt`
