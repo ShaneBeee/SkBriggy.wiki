@@ -44,7 +44,7 @@ NOTE: While it may show custom biomes from data packs, Bukkit (and therefor Skri
 Pattern: `block[ ]pos`
 - Represents the pos of a block. Similar to the location argument, but using integers instead of doubles.     
 This will return a Location which can be used in Skript.     
-See[**McWiki**](https://minecraft.wiki/w/Argument_types#block_pos) for more details.
+See [**McWiki**](https://minecraft.wiki/w/Argument_types#block_pos) for more details.
 
 ### BlockState:
 Pattern: `block[[ ](state|data)]`     
