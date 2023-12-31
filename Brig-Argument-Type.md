@@ -35,6 +35,10 @@ ex: `register double arg "blah" using 1 and 5`
 1 being the min amount and 5 being the max amount. 
 
 # MINECRAFT:      
+### Angle:
+Pattern: `angle`
+- Represents an angle (returns as a number valued between -180 and 180)
+
 ### Biome:
 Pattern: `biome`         
 - Represents a biome that is register to the server.    
@@ -107,6 +111,10 @@ Pattern: `potion[ ]effect[ type]`
 ### Recipe:
 Pattern: `recipe`       
 - Represents a recipe. If you have an addon (such as SkBee) which supports NamespacedKeys it will return as a NamespacedKey otherwise it will return as a string.      
+
+### Rotation:
+Pattern: `rotation`
+- Represents a rotation as a yaw/pitch. Will return as a Location object which you can therefore get the yaw/pitch from.
 
 ### Sound:
 Pattern: `sound`         
