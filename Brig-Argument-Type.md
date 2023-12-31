@@ -42,7 +42,11 @@ Pattern: `angle`
 ### Biome:
 Pattern: `biome`         
 - Represents a biome that is register to the server.    
-NOTE: While it may show custom biomes from data packs, Bukkit (and therefor Skript) will not recognize the custom biomes.    
+NOTE: While it may show custom biomes from data packs, Bukkit (and therefore Skript) will not recognize the custom biomes.    
+
+### Biome Key:
+Pattern: `biome[ ]key`
+- Represents a biome that is registered to the server. This will return as a [**NamespacedKey**](https://github.com/ShaneBeee/SkBriggy/wiki/Brig-Argument-Type#namespacedkey)
 
 ### Block POS:
 Pattern: `block[ ]pos`
