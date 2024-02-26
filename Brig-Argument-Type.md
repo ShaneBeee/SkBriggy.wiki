@@ -60,6 +60,12 @@ Pattern: `block[[ ](state|data)]`
 This will return a BlockData which can be used in Skript.    
 See [**McWiki**](https://minecraft.wiki/w/Argument_types#minecraft:block_state) for a more detailed description of what you can do.
 
+### Block Predicate:
+Pattern: `block[ ]predicate`
+- Represents a predicate object which can be used to filter blocks.     
+This will return a Predicate object which can be used with SkBriggy's predicate expression and condition.    
+See [**McWiki**](https://minecraft.wiki/w/Argument_types#minecraft:block_predicate) for a more detailed description of what you can do.
+
 ### Command:
 Pattern: `command`     
 - Represents a command. This allows users to enter the name and arguments of any other command as an argument to this command.    
@@ -86,6 +92,12 @@ Pattern: `item[stack]`
 - Represents an ItemStack which also supports NBT, just like Minecraft's give command.    
 Typed as `minecraft:diamond_sword{Damage:500}`.       
 If you want to not have the NBT available, see [**ItemType**](#itemtype)
+
+### ItemStack Predicate:
+Pattern: `item[[ ]stack][ ]predicate`
+- Represents a predicate object which can be used to filter items.     
+This will return a Predicate object which can be used with SkBriggy's predicate expression and condition.    
+See [**McWiki**](https://minecraft.wiki/w/Argument_types#minecraft:item_predicate) for a more detailed description of what you can do.
     
 ### LootTable:
 Pattern: `loot[ ]table`   
