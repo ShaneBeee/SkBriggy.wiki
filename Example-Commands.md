@@ -40,9 +40,9 @@ brig command /breaky:
 				apply suggestion "burnt" with tooltip "oof"
 ```
 **Usage**:
-`/breaky bacon crispy`
-`/breaky eggs sunny_side_up`
-`/breaky toast medium`
+`/breaky bacon crispy`      
+`/breaky eggs sunny_side_up`      
+`/breaky toast medium`      
 
 # Item Command
 ```hs
