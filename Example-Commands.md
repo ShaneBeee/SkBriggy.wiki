@@ -39,7 +39,7 @@ brig command /breaky:
 				apply suggestion "dark" with tooltip "nice and crisy"
 				apply suggestion "burnt" with tooltip "oof"
 ```
-**Usage**:
+**Usage**:      
 `/breaky bacon crispy`      
 `/breaky eggs sunny_side_up`      
 `/breaky toast medium`      
