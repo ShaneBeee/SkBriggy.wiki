@@ -18,15 +18,31 @@ brig command /brigban <player> <time:int> <span:string> <reason:greedy string>:
 **Visual**:         
 ![](https://i.imgur.com/tIQToCc.gif)
 
-# Teleport Command
-```hs
-brig command /letp <player> <location>:
-	trigger:
-		teleport {_player} to {_location}
+# Breakfast Command
+This is purely to show off arguments
+```vb
+brig command /breaky:
+	arguments:
+		register string arg named "type" using "bacon", "eggs" and "toast"
+		register string arg named "style":
+			if brig-arg-1 = "bacon":
+				apply suggestion "crispy" with tooltip "nice and crispy"
+				apply suggestion "soft" with tooltip "ewww"
+			else if {_type} = "eggs":
+				apply suggestion "sunny_side_up" with tooltip "facing the sun"
+				apply suggestion "scrambled" with tooltip "all mixed up"
+				apply suggestion "soft_boiled" with tooltip "swimmin for a short time"
+				apply suggestion "hard_boiled" with tooltip "eww, thats nasty"
+			else if {_type} = "toast":
+				apply suggestion "light" with tooltip "just a touch of heat"
+				apply suggestion "medium" with tooltip "well that sounds perfect"
+				apply suggestion "dark" with tooltip "nice and crisy"
+				apply suggestion "burnt" with tooltip "oof"
 ```
-**Usage**:     
-`/letp ShaneBee ~ ~20 ~`    
-`/letp @r 1 100 1`
+**Usage**:
+`/breaky bacon crispy`
+`/breaky eggs sunny_side_up`
+`/breaky toast medium`
 
 # Item Command
 ```hs
@@ -71,24 +87,12 @@ brig command /delhome:
 			send "&7[&bHOMES&7] &cInvalid home &f""&e%{_home}%&f"""
 ```
 
-# Breakfast Command
-This is purely to show off arguments
-```vb
-brig command /breaky:
-	arguments:
-		register string arg named "type" using "bacon", "eggs" and "toast"
-		register string arg named "style":
-			if brig-arg-1 = "bacon":
-				apply suggestion "crispy" with tooltip "nice and crispy"
-				apply suggestion "soft" with tooltip "ewww"
-			else if {_type} = "eggs":
-				apply suggestion "sunny_side_up" with tooltip "facing the sun"
-				apply suggestion "scrambled" with tooltip "all mixed up"
-				apply suggestion "soft_boiled" with tooltip "swimmin for a short time"
-				apply suggestion "hard_boiled" with tooltip "eww, thats nasty"
-			else if {_type} = "toast":
-				apply suggestion "light" with tooltip "just a touch of heat"
-				apply suggestion "medium" with tooltip "well that sounds perfect"
-				apply suggestion "dark" with tooltip "nice and crisy"
-				apply suggestion "burnt" with tooltip "oof"
+# Teleport Command
+```hs
+brig command /letp <player> <location>:
+	trigger:
+		teleport {_player} to {_location}
 ```
+**Usage**:     
+`/letp ShaneBee ~ ~20 ~`    
+`/letp @r 1 100 1`
