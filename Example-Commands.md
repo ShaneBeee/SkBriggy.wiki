@@ -39,12 +39,30 @@ brig command /breaky:
 				apply suggestion "dark" with tooltip "nice and crisy"
 				apply suggestion "burnt" with tooltip "oof"
 ```
-**Usage**:      
-`/breaky bacon crispy`      
-`/breaky eggs sunny_side_up`      
-`/breaky toast medium`      
+**Usage**:  
+`/breaky bacon crispy`  
+`/breaky eggs sunny_side_up`  
+`/breaky toast medium`  
 
-# Item Command
+# Delete Entities Command
+Delete (rather than kill) entities
+```vb
+#! Delete Entities !#
+brig command /delete <entities> [<world>]:
+	trigger:
+		if {_world} is set:
+			delete entities in ({_entities::*} where [world of input = {_world}])
+		else:
+			delete entities in {_entities::*}
+```
+**Usages**:  
+`/delete @e[distance=..10]` Will delete entities within a distance of 10   
+`/delete @e[distance=10..]` Will delete all entities 10 meters away and further
+`/delete @e[type=minecraft:sheep]` Will delete all sheep  
+`/delete @e[nbt={NoAI:1b}]` Will delete all entities with AI turned off
+
+# Item Give Command
+Give an item to the player
 ```hs
 brig command /i <item> [<amount:int>]:
 	permission: customcommands.items.give
@@ -56,6 +74,19 @@ brig command /i <item> [<amount:int>]:
 `/i minecraft:diamond_sword{Damage:500}`     
 `/i diamond 100`      
 `/i minecraft:oak_stairs 64` 
+
+# Item Set Slot Command
+Set a specific slot of a player to an item
+```vb
+brig command /setitem:
+	arguments:
+		register players arg "players"
+		register int arg "slot" with min 0 and max 40
+		register itemstack arg "item"
+	trigger:
+		loop {_players::*}:
+			set slot {_slot} of loop-value to {_item}
+```
 
 # Home Command
 ```hs
@@ -89,10 +120,29 @@ brig command /delhome:
 
 # Teleport Command
 ```hs
-brig command /letp <player> <location>:
+brig command /letp <players> <location>:
 	trigger:
-		teleport {_player} to {_location}
+		teleport {_players::*} to {_location}
 ```
 **Usage**:     
 `/letp ShaneBee ~ ~20 ~`    
 `/letp @r 1 100 1`
+
+# View Distance Command
+Set the view distance of players (Requires a PaperMC server)  
+The distance is limited between 2 and 32
+```vb
+brig command /viewdistance:
+	aliases: view
+	arguments:
+		register int arg "distance" with min 2 and max 32
+		register optional players arg "players"
+	trigger:
+		if {_players::*} is not set:
+			set {_players::*} to player
+		set view distance of {_players::*} to {_distance}
+```
+**Usage**:   
+`/view 5 @p` Set view distance of all players to 5  
+`/view 10 ShaneBee` Set the view distance of a specific player to 10  
+
