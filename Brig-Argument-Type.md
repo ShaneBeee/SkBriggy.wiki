@@ -206,7 +206,8 @@ Pattern: `string`
 ### Literal:
 Pattern: `lit[eral]`
 - Represents a literal string. This is the same as a string arg, but player's will not be able to enter words that aren't in the suggestions.
-- You're going to definitely want to apply suggestions here or the argument will be useless.
+- You're going to definitely want to use the `using %strings%` part of the pattern to identify your literal strings.
+- This argument does not support using the register arg section (you will need to use as an effect)
 
 ### Text:
 Pattern: `text`         
