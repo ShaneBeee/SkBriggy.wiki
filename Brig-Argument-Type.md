@@ -203,6 +203,10 @@ Pattern: `boolean`
 Pattern: `string`      
 - Represents a single word. These words can only contain alphanumeric characters (A-Z, a-z and 0-9), and the underscore character.
 
+### Literal:
+Pattern: `lit[eral]`
+- Represents a literal string. This is the same as a string arg, but player's will not be able to enter words that aren't in the suggestions.
+
 ### Text:
 Pattern: `text`         
 - Represents a string. These can be single words, like the `string` argument, or have additional characters (e.g. spaces, symbols) if surrounded by quotes. To type quotation marks, you can use `\"` to escape these special characters.     
