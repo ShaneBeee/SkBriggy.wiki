@@ -206,6 +206,7 @@ Pattern: `string`
 ### Literal:
 Pattern: `lit[eral]`
 - Represents a literal string. This is the same as a string arg, but player's will not be able to enter words that aren't in the suggestions.
+- You're going to definitely want to apply suggestions here or the argument will be useless.
 
 ### Text:
 Pattern: `text`         
