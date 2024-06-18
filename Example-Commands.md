@@ -57,7 +57,7 @@ brig command /delete <entities> [<world>]:
 ```
 **Usages**:  
 `/delete @e[distance=..10]` Will delete entities within a distance of 10   
-`/delete @e[distance=10..]` Will delete all entities 10 meters away and further
+`/delete @e[distance=10..]` Will delete all entities 10 meters away and further     
 `/delete @e[type=minecraft:sheep]` Will delete all sheep  
 `/delete @e[nbt={NoAI:1b}]` Will delete all entities with AI turned off
 
