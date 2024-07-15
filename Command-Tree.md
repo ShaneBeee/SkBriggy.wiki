@@ -18,5 +18,7 @@ brig command tree /leban:
 - `aliases` = Aliases for this command.
 
 ### Sections:
-- `register arg` = Register another subcommand within this one. Supports multiple.
-- `trigger` = Like any other command, this is what will execute when the command is run.
+Both of these are optional, but you will require one or the other.
+- `register arg` = Register another subcommand within this one. Supports multiple [Optional].
+- `trigger` = Like any other command, this is what will execute when the command is run [Optional].
+
