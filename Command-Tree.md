@@ -33,9 +33,11 @@ Just like the command tree, arguments and triggers are optional, but you will re
 - `trigger` = Like any other command, this is what will execute when the command is run. [Optional]
 
 ## Examples:
+Gamemode command example with optional arg that can be bypassed.     
+This was designed to match the vanilla gamemode command.
 ```applescript
-# Example with optional arg that can be bypassed
-brig command tree /legamemode:
+
+brig command tree /gamemode:
 	literal arg "gamemode" using "adventure", "creative", "spectator", "survival":
 		# When optional, the trigger will still run but the arg is ignored
 		optional players arg "players":
@@ -44,7 +46,9 @@ brig command tree /legamemode:
 				set {_players::*} to {_players::*} ? player
 				set {_gamemode} to {_gamemode} parsed as gamemode
 				set gamemode of {_players::*} to {_gamemode}
+```
 
+```applescript
 # Example similar to above but using 2 different triggers
 brig command tree /spawn:
 	world arg "world":
