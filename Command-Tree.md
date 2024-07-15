@@ -64,7 +64,7 @@ brig command tree /spawn:
 This example shows of how to use the `suggestions` section along with applying suggestions with tooltips.
 ```applescript
 # Example showing off suggestions with tooltips
-brig command tree /lewarp:
+brig command tree /warp:
 	string arg "warp":
 		suggestions:
 			loop {warps::*}:
