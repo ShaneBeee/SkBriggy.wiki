@@ -33,6 +33,7 @@ Just like the command tree, arguments and triggers are optional, but you will re
 - `trigger` = Like any other command, this is what will execute when the command is run. [Optional]
 
 ## Examples:
+### Gamemode:
 Gamemode command example with optional arg that can be bypassed.     
 This was designed to match the vanilla gamemode command.
 ```applescript
