@@ -15,7 +15,7 @@ brig command tree /leban:
 - `permission` = Just like Skript, the permission the player will require for this command.
 - `description` = Just like Skript, this is a string that will be used in the help command.
 - `usages` = This is the usage which is shown in the specific `/help <command>` page. Separate multiple usages by comma.
-- `aliases` = Aliases for this command.",
+- `aliases` = Aliases for this command.
 
 ### Sections:
 - `register arg` = Register another subcommand within this one. Supports multiple.
