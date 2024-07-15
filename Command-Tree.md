@@ -48,7 +48,8 @@ brig command tree /gamemode:
 				set {_gamemode} to {_gamemode} parsed as gamemode
 				set gamemode of {_players::*} to {_gamemode}
 ```
-
+### Spawn Command:
+This example shows how to use 2 different triggers in one command.
 ```applescript
 # Example similar to above but using 2 different triggers
 brig command tree /spawn:
@@ -58,7 +59,10 @@ brig command tree /spawn:
 	# if the argument isn't entered, this will execute
 	trigger:
 		teleport player to spawn of world of player
-
+```
+### Warp Command:
+This example shows of how to use the `suggestions` section along with applying suggestions with tooltips.
+```applescript
 # Example showing off suggestions with tooltips
 brig command tree /lewarp:
 	string arg "warp":
@@ -71,7 +75,10 @@ brig command tree /lewarp:
 				teleport player to {warps::%{_warp}%}
 			else:
 				send "No warp available for %{_warp}%"
-
+```
+### Ban Command:
+This is a simple example to showing using multiple sub args to create a ban command.
+```applescript
 brig command tree /leban:
 	description: &bThis allows you to ban players
 	usages: /leban &7<&bplayers&7> &7<&btimespan&7>
