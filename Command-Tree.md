@@ -19,6 +19,15 @@ brig command tree /leban:
 
 ### Sections:
 Both of these are optional, but you will require one or the other.
-- `register arg` = Register another subcommand within this one. Supports multiple [Optional].
-- `trigger` = Like any other command, this is what will execute when the command is run [Optional].
+- `register arg` = Register another subcommand within this one. Supports multiple. [Optional]
+- `trigger` = Like any other command, this is what will execute when the command is run. [Optional]
 
+## Registering an Arg/SubCommand:
+### Entries:
+- `permission` = Each subcommand can have its own permission.
+
+### Sections:
+Just like the command tree, arguments and triggers are optional, but you will require one or the other.
+- `suggestions` = You can apply suggestions (with tooltips) to a subcommand. See `apply suggestion` effect, and examples. [Optional]
+- `register arg` = Register another subcommand within this one. Supports multiple. [Optional]
+- `trigger` = Like any other command, this is what will execute when the command is run. [Optional]
