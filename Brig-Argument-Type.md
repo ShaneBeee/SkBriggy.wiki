@@ -142,7 +142,8 @@ Pattern: `team`
    
 ### Time:
 Pattern: `time`         
-- Represents a Minecraft world time. Ex `1d` would be 1 minecraft day or 24000 ticks.      
+- Represents a Minecraft world time. Ex `1d` would be 1 minecraft day or 24000 ticks.  
+- This will return as an integer (so `1d` would return as `24000`).
 
 ### World:
 Pattern: `world`
