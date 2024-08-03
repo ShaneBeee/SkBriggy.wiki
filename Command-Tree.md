@@ -60,22 +60,6 @@ brig command tree /spawn:
 	trigger:
 		teleport player to spawn of world of player
 ```
-### Warp Command:
-This example shows of how to use the `suggestions` section along with applying suggestions with tooltips.
-```applescript
-# Example showing off suggestions with tooltips
-brig command tree /warp:
-	string arg "warp":
-		suggestions:
-			loop {warps::*}:
-				set {_s} to "&7x: &b%x coord of loop-value% &7y: &b%y coord of loop-value% &7z: &b%z coord of loop-value% &7world: &a%world of loop-value%"
-				apply suggestion loop-index with tooltip {_s}
-		trigger:
-			if {warps::%{_warp}%} is set:
-				teleport player to {warps::%{_warp}%}
-			else:
-				send "No warp available for %{_warp}%"
-```
 ### Ban Command:
 This is a simple example to showing using multiple sub args to create a ban command.
 ```applescript
@@ -93,4 +77,69 @@ brig command tree /leban:
 						ban {_players::*} due to "&c" + {_reason} for {_timespan}
 						kick {_players::*} due to "&c" + {_reason}
 
+```
+### Warp Command:
+This example shows of how to use the `suggestions` section along with applying suggestions with tooltips.
+```applescript
+# Example showing off suggestions with tooltips
+brig command tree /warp:
+	string arg "warp":
+		suggestions:
+			loop {warps::*}:
+				set {_s} to "&7x: &b%x coord of loop-value% &7y: &b%y coord of loop-value% &7z: &b%z coord of loop-value% &7world: &a%world of loop-value%"
+				apply suggestion loop-index with tooltip {_s}
+		trigger:
+			if {warps::%{_warp}%} is set:
+				teleport player to {warps::%{_warp}%}
+			else:
+				send "No warp available for %{_warp}%"
+```
+### Warp Command with Permissions:
+This example shows a similar warp command, but with subcommands that each have their own permissions
+```AppleScript
+brig command tree /warps:
+	description: All your warpin needs!
+	# We use literal args to make sure the player can only type these options
+	literal arg "set":
+		# Each subcommand can have its own permission
+		permission: warps.set
+		string arg "warp":
+			trigger:
+				if {warps::%{_warp}%} is set:
+					send "&7[&bWarps&7] &6Warp already set &r'&c%{_warp}%&r'"
+				else:
+					set {warps::%{_warp}%} to location of player
+					send "&7[&bWarps&7] &6Created new warp &r'&b%{_warp}%&r'"
+
+	literal arg "delete":
+		permission: warps.delete
+		string arg "warp":
+			suggestions:
+				apply suggestions (indexes of {warps::*})
+			trigger:
+				if {warps::%{_warp}%} is set:
+					delete {warps::%{_warp}%}
+					send "&7[&bWarps&7] &6Deleted warp &r'&b%{_warp}%&r'"
+				else:
+					send "&7[&bWarps&7] &6Unknown warp &r'&c%{_warp}%&r'"
+
+	literal arg "warp":
+		permission: warps.warp
+		string arg "warp":
+			suggestions:
+				loop {warps::*}:
+					set {_s} to "&7x: &b%x coord of loop-value% &7y: &b%y coord of loop-value% &7z: &b%z coord of loop-value% &7world: &a%world of loop-value%"
+					apply suggestion loop-index with tooltip {_s}
+			players arg "players":
+				permission: warps.warp.other
+				trigger:
+					if {warps::%{_warp}%} is set:
+						teleport {_players::*} to {warps::%{_warp}%}
+					else:
+						send "&7[&bWarps&7] &6Unknown warp &r'&c%{_warp}%&r'"
+			trigger:
+				if {warps::%{_warp}%} is set:
+					teleport player to {warps::%{_warp}%}
+				else:
+					send "&7[&bWarps&7] &6Unknown warp &r'&c%{_warp}%&r'"
 ```
