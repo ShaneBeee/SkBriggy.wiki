@@ -1,6 +1,6 @@
 A command tree is just like any other command, but comes with an easier way to handle arguments.     
 Arguments can be registered within a command tree as well as within other arguments.      
-Each argument can have more arguments and their own triggers. 
+Each argument can have more arguments and their own triggers, as well as their own permissions.    
 
 ## Registering a Command Tree:
 ### Syntax:
