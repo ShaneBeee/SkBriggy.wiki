@@ -8,4 +8,4 @@ See all the different types of [**Command Arguments**](https://github.com/ShaneB
 
 Need some examples... I Gotchu:
 - [**Brig Command Examples**](https://github.com/ShaneBeee/SkBriggy/wiki/Example-Commands)
-- [**Brig Command Tree Examples**]()
+- [**Brig Command Tree Examples**](https://github.com/ShaneBeee/SkBriggy/wiki/Example-Command-Trees)
