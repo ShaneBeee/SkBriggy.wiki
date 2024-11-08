@@ -31,3 +31,7 @@ brig command tree /warp:
 				send "[WARPS] &aTeleporting to warp &6%{_name}%"
 				teleport player to {warps::%{_name}%}
 ```
+Usage:
+- `/warp set pond`
+- `/warp delete pond`
+- `/warp warp pond`
