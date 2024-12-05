@@ -85,7 +85,7 @@ Pattern: `enchant[ment]`
 
 ### EntityType:
 Pattern: `entitytype`     
-- Represents a type of entity in Minecraft. Will return as a Skript EntityData (which is basically entity type in Skript)     
+- Represents a type of entity in Minecraft. (Skript doesn't support this but SkBee does as `Minecraft Entity Type`)    
 
 ### ItemStack:
 Pattern: `item[stack]`     
@@ -187,8 +187,12 @@ Pattern: `(namespacedkey|mckey)`
 - Represents a Minecraft ResourceLocation, commonly known as NamespacedKey in Bukkit. If you have an addon (such as SkBee) which supports NamespacedKeys it will return as such otherwise it will return as a string.    
      
 # SKRIPT:
+### EntityData:
+Pattern: `entity[ ]data`
+- Represents a Skript EntityData. Similar to a Minecraft EntityType but using Skript's custom class.
+
 ### ItemType:
-Pattern: `itemtype`     
+Pattern: `item[ ]type`     
 - Represents a Skript ItemType. Similar to a Minecraft ItemStack but without the "minecraft:" namespace and without NBT. 
 
 ### Skriptcolor:
