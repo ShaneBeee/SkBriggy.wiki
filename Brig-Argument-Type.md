@@ -41,8 +41,7 @@ Pattern: `angle`
 
 ### Biome:
 Pattern: `biome`         
-- Represents a biome that is register to the server.    
-NOTE: While it may show custom biomes from data packs, Bukkit (and therefore Skript) will not recognize the custom biomes.    
+- Represents a biome that is register to the server.   
 
 ### Biome Key:
 Pattern: `biome[ ]key`
