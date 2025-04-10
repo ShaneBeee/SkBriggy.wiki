@@ -78,7 +78,7 @@ See [**McWiki**](https://minecraft.wiki/w/Argument_types#minecraft:component) fo
 ### Dimension:
 Pattern: `dimension`
 - Represents a dimension in Minecraft (referred to as a World in Bukkit).      
-Same as a world but will use Minecraft namespaces.
+Same as the [world](https://github.com/ShaneBeee/SkBriggy/wiki/Brig-Argument-Type#world) arg type, but will use Minecraft namespaces in suggestions.
 
 ### Enchantment:
 Pattern: `enchant[ment]`   
@@ -147,7 +147,7 @@ Pattern: `time`
 
 ### World:
 Pattern: `world`
-- Represents a world. Similar to dimension but using Bukkit world names not Minecraft namespaces.
+- Represents a world. Similar to the [dimension](https://github.com/ShaneBeee/SkBriggy/wiki/Brig-Argument-Type#dimension) arg type but using Bukkit world names not Minecraft namespaces for suggestions.
 
 # ENTITY:
 ### Entity:
