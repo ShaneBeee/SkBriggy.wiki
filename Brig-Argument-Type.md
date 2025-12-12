@@ -84,7 +84,11 @@ Pattern: `enchant[ment]`
 
 ### EntityType:
 Pattern: `entitytype`     
-- Represents a type of entity in Minecraft. (Skript doesn't support this but SkBee does as `Minecraft Entity Type`)    
+- Represents a type of entity in Minecraft. (Skript doesn't support this but SkBee does as `Minecraft Entity Type`)   
+
+### Gamemode
+Pattern: `game[ ]mode`   
+- Represents a [gamemode](https://docs.skriptlang.org/classes.html?search=#gamemode) for a player.     
 
 ### ItemStack:
 Pattern: `item[stack]`     
