@@ -41,7 +41,7 @@ Pattern: `angle`
 
 ### Biome:
 Pattern: `biome`         
-- Represents a biome that is register to the server.   
+- Represents a biome that is registered to the server. This will return as a biome object.  
 
 ### Biome Key:
 Pattern: `biome[ ]key`
