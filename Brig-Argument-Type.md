@@ -81,10 +81,11 @@ Same as the [world](https://github.com/ShaneBeee/SkBriggy/wiki/Brig-Argument-Typ
 
 ### Enchantment:
 Pattern: `enchant[ment]`   
+- Represents an enchantment in Minecraft.
 
-### EntityType:
-Pattern: `entitytype`     
-- Represents a type of entity in Minecraft. (Skript doesn't support this but SkBee does as `Minecraft Entity Type`)   
+### Entity Type:
+Pattern: `entity[ ]type`     
+- Represents a type of entity in Minecraft. (Skript doesn't support this but SkBee does as [Minecraft Entity Type](https://skripthub.net/docs/?id=11377))   
 
 ### Game Mode:
 Pattern: `game[ ]mode`   
@@ -118,6 +119,7 @@ If you have SkBee with NBT enabled, this will return as an NBT Compound, otherwi
       
 ### Objective:
 Pattern: `objective`         
+- Represents an objective in a scoreboard. Do note this is referring to a vanilla scoreboard, not something like SkBee's FastBoards.  
 
 ### Particle:
 Pattern: `particle`         
@@ -126,6 +128,9 @@ You can retrieve the data type and particle from this, see docs for [**ParticleD
 
 ### PotionEffectType:
 Pattern: `potion[ ]effect[ type]`
+- Represents a potion effect type.   
+Not to be confused with potion effect.   
+See [Potion Effect Type](https://docs.skriptlang.org/classes.html#potioneffecttype) on Skript's docs for more details.  
 
 ### Recipe:
 Pattern: `recipe`       
@@ -187,7 +192,8 @@ If no world is included it will default to the world of the executor of the comm
 
 ### NamespacedKey:
 Pattern: `(namespacedkey|mckey)`    
-- Represents a Minecraft ResourceLocation, commonly known as NamespacedKey in Bukkit. If you have an addon (such as SkBee) which supports NamespacedKeys it will return as such otherwise it will return as a string.    
+- Represents a Minecraft ResourceLocation/Identifier, commonly known as NamespacedKey in Bukkit.   
+If you have an addon (such as SkBee) which supports NamespacedKeys it will return as such otherwise it will return as a string.    
      
 # SKRIPT:
 ### EntityData:
