@@ -208,6 +208,13 @@ Pattern: `item[ ]type`
 Pattern: `skript[ ]color`
 - Represents a color in Skript.  
 
+### Timespan:
+Pattern: `time[ ]span`
+- Represents a [Timespan](https://docs.skriptlang.org/classes.html?search=#timespan) in Skript.  
+- Supports `forever` (as an infinity timespan)
+- Suggestions will show different timespan types
+- Supports things like `10t`, `10ticks`, `10d`, `10days`, etc.
+
 # OTHER:
 ### Boolean:
 Pattern: `boolean`
